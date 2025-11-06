@@ -13,7 +13,7 @@ JDBC_Applications/
 │               └── nimbus/
 │                   ├── parta/          # JDBC Connection and Data Fetching
 │                   ├── partb/          # CRUD Operations on Product Table
-│                   └── partc/          # Student Management System (MVC)
+│                   └── partc/          # Student Management System (MVC).
 ├── pom.xml
 └── README.md
 ```
